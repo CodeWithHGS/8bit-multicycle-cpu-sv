@@ -1,0 +1,26 @@
+# Vivado project file & generated directories
+*.xpr
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.gen/
+.Xil/
+jobs/
+synth_1/
+
+# Vivado / XSIM logs, journals, waveforms, and checkpoints
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.dcp
+xsim.dir/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
